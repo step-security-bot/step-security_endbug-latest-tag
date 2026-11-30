@@ -1,0 +1,21 @@
+name: Build action
+on:
+  push:
+    paths:
+      - src/**
+      - package.json
+      - package-lock.json
+      - .github/workflows/build.yml
+
+jobs:
+  build:
+    name: Build with @zeit/ncc
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: write
+
+    steps:
+      - uses: actions/checkout@v7
+      - run: npm i
+      - run: npm run build
