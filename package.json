@@ -1,0 +1,40 @@
+{
+  "name": "@step-security/latest-tag",
+  "private": true,
+  "version": "1.6.3",
+  "description": "Automatically generate & update a 'latest' tag for your releases",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "ncc build src/action.ts --minify -o dist",
+    "lint": "gts lint",
+    "fix": "gts fix",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "clean": "gts clean"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/step-security/endbug-latest-tag.git"
+  },
+  "author": "step-security",
+  "publisher": "step-security",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/step-security/endbug-latest-tag/issues"
+  },
+  "homepage": "https://github.com/step-security/endbug-latest-tag#readme",
+  "dependencies": {
+    "@actions/core": "^1.11.1",
+    "axios": "^1.21.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.4",
+    "@typescript-eslint/eslint-plugin": "^8.3.0",
+    "@vercel/ncc": "^0.38.2",
+    "gts": "^5.3.1",
+    "typescript": "^5.4.3"
+  },
+  "engines": {
+    "node": ">=24",
+    "npm": ">=11"
+  }
+}
